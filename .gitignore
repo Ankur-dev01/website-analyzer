@@ -1,0 +1,8 @@
+node_modules/
+dist/
+web/.next/
+web/node_modules/
+projects/
+output/
+.env*
+*.log

@@ -1,0 +1,25 @@
+{
+  "name": "website-analyzer",
+  "version": "1.0.0",
+  "description": "Website Analysis & Design System Extraction Toolkit",
+  "type": "module",
+  "main": "src/cli.ts",
+  "bin": {
+    "website-analyzer": "src/cli.ts"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/cli.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.61.1",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "@types/node": "^22.10.2"
+  }
+}
